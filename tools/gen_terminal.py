@@ -82,7 +82,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
 <rect width="{W}" height="{H}" fill="{BG}" shape-rendering="crispEdges"/>
 <rect width="{W}" height="28" fill="{BAR}" shape-rendering="crispEdges"/>
 <rect x="14" y="10" width="8" height="8" fill="#c96a5a"/><rect x="30" y="10" width="8" height="8" fill="#e0b45c"/><rect x="46" y="10" width="8" height="8" fill="#9cc48a"/>
-<text x="{W / 2}" y="19" fill="{DIM}" text-anchor="middle" style="font-size:12px">vinicius@peak-valley: ~</text>
+<text x="{W / 2}" y="19" fill="{DIM}" text-anchor="middle" style="font-size:12px">~/viniz17</text>
 {"".join(body)}
 </svg>'''
 open("assets/terminal.svg", "w", encoding="utf-8").write(svg)
