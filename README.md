@@ -18,6 +18,4 @@ I run [Peak Valley Studio](https://github.com/Peak-Valley-Studio) and work on [S
 
 <br clear="left">
 
-<img src="https://skillicons.dev/icons?i=react,ts,nextjs,firebase,cloudflare,postgres,tailwind" height="36">
-
 <img width="100%" alt="Pixel art: the same valley at night with fireflies" src="assets/footer.gif">

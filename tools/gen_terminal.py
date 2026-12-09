@@ -22,8 +22,8 @@ LINES = [
     ("ask-me-about", ["indie hacking", "flag theory", "remote react native roles"]),
 ]
 
-BG, BAR, FG, DIM, ACC = "#1b1733", "#2b2450", "#f4ead5", "#8d84b8", "#ff9e62"
-PROMPT_COL = ["#ff9e62", "#ffd27a", "#9fd8ff", "#c9a7ff", "#8fe3a8"]
+BG, BAR, FG, DIM, ACC = "#17231d", "#22342b", "#ece6d2", "#7f9a88", "#e0b45c"
+PROMPT_COL = ["#e0b45c", "#9cc48a", "#8fc1c8", "#d9c49a", "#b5d68a"]
 
 W = 820
 H = Y0 + LH * len(LINES) + 8
@@ -81,7 +81,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
 <style>text{{font-family:"Courier New",Courier,monospace;font-size:{FS}px;font-weight:bold;white-space:pre}}{"".join(css)}</style>
 <rect width="{W}" height="{H}" fill="{BG}" shape-rendering="crispEdges"/>
 <rect width="{W}" height="28" fill="{BAR}" shape-rendering="crispEdges"/>
-<rect x="14" y="10" width="8" height="8" fill="#ff6b6b"/><rect x="30" y="10" width="8" height="8" fill="#ffd27a"/><rect x="46" y="10" width="8" height="8" fill="#8fe3a8"/>
+<rect x="14" y="10" width="8" height="8" fill="#c96a5a"/><rect x="30" y="10" width="8" height="8" fill="#e0b45c"/><rect x="46" y="10" width="8" height="8" fill="#9cc48a"/>
 <text x="{W / 2}" y="19" fill="{DIM}" text-anchor="middle" style="font-size:12px">vinicius@peak-valley: ~</text>
 {"".join(body)}
 </svg>'''
