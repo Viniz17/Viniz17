@@ -1,12 +1,8 @@
 <img width="100%" alt="Pixel art: a developer coding by a campfire in a mountain valley at sunset" src="assets/header.gif">
 
-### Hi, I'm Vinicius
+<img width="100%" alt="Vinicius Deniz: mobile developer from Rio de Janeiro. Building Nurtr and CareClub at Peak Valley Studio. Stack: React Native, Expo, TypeScript, Firebase, RevenueCat. Outside of code: kickboxing, JDM and drifting, heavy metal. Ask me about indie hacking, flag theory and remote React Native roles." src="assets/terminal.svg">
 
-Mobile developer from Rio, working with React Native and Expo. I run [Peak Valley Studio](https://github.com/Peak-Valley-Studio), where I build my own apps, and I also work on [Shareitt](https://shareitt.org).
-
-Open to remote React Native roles. You can reach me at viniciusdeniz84@gmail.com or [@Vinicius_Deniz](https://x.com/Vinicius_Deniz).
-
-### Apps
+I run [Peak Valley Studio](https://github.com/Peak-Valley-Studio) and work on [Shareitt](https://shareitt.com). Open to remote React Native roles: viniciusdeniz84@gmail.com · [@Vinicius_Deniz](https://x.com/Vinicius_Deniz)
 
 <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/d5/ba/ecd5ba7c-e748-d835-b2f2-b3e35cb250b0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" width="40" align="left">
 
@@ -22,12 +18,6 @@ Open to remote React Native roles. You can reach me at viniciusdeniz84@gmail.com
 
 <br clear="left">
 
-### Stack
-
-React Native, Expo, TypeScript, Reanimated, NativeWind, Zustand, TanStack Query, Firebase, RevenueCat, PostHog, Next.js, Cloudflare, Postgres and the Claude API.
-
 <img src="https://skillicons.dev/icons?i=react,ts,nextjs,firebase,cloudflare,postgres,tailwind" height="36">
-
-Outside of code I train kickboxing.
 
 <img width="100%" alt="Pixel art: the same valley at night with fireflies" src="assets/footer.gif">
